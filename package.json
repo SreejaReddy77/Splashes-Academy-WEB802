@@ -1,0 +1,28 @@
+{
+  "name": "splashes-academy-web802",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WEB802 Splashes Academy project",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "build:css": "sass css/styles.scss css/styles.css --no-source-map",
+    "test": "node --test test/*.test.js",
+    "seed": "node server/seed.js",
+    "create-admin": "node server/create-admin.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "connect-mongo": "^6.0.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "mongodb": "^7.10.0",
+    "mongoose": "^9.13.2"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^11.4.0",
+    "sass": "^1.108.2",
+    "supertest": "^7.3.2"
+  }
+}
