@@ -1,0 +1,1312 @@
+:root {
+    --navy: #002542;
+    --deep: #001b35;
+    --aqua: #22b8c4;
+    --teal: #39c7c8;
+    --mint: #dff8f6;
+    --ice: #f4fdff;
+    --line: #b9e7e8;
+    --white: #ffffff;
+    --text: #17324b;
+}
+
+/* =========================
+   BASIC PAGE SETTINGS
+   ========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, "Helvetica Neue", sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    color: var(--navy);
+}
+
+
+/* =========================
+   NAVIGATION
+   ========================= */
+
+.navbar {
+    min-height: 76px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+
+.navbar .container {
+    max-width: 1200px;
+}
+
+.navbar-brand {
+    margin-right: 25px;
+    padding: 0;
+}
+
+.navbar-brand img {
+    display: block;
+    width: 155px !important;
+    height: 52px !important;
+    max-width: 155px !important;
+    object-fit: contain;
+}
+
+.navbar .nav-link {
+    font-weight: 700;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    color: var(--deep) !important;
+    margin: 0.2rem 0.22rem;
+    white-space: nowrap;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--aqua) !important;
+}
+
+
+/* =========================
+   BUTTONS
+   ========================= */
+
+.btn {
+    transition: 0.2s ease;
+}
+
+.btn-aqua {
+    background: linear-gradient(
+        135deg,
+        var(--aqua),
+        var(--teal)
+    );
+    border: 0;
+    color: var(--white);
+    font-weight: 700;
+    border-radius: 8px;
+}
+
+.btn-aqua:hover {
+    color: var(--white);
+    transform: translateY(-1px);
+    box-shadow: 0 6px 16px rgba(34, 184, 196, 0.25);
+}
+
+.btn-outline-navy {
+    border: 2px solid var(--navy);
+    color: var(--navy);
+    font-weight: 700;
+    border-radius: 8px;
+}
+
+.btn-outline-navy:hover {
+    background: var(--navy);
+    color: var(--white);
+}
+
+
+/* =========================
+   HOME HERO
+   ========================= */
+
+.hero-home {
+    min-height: 570px;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(244, 253, 255, 0.98) 0%,
+            rgba(244, 253, 255, 0.93) 42%,
+            rgba(244, 253, 255, 0.12) 68%
+        ),
+        url("../images/hero-swimmers.jpg")
+        center right / cover no-repeat;
+
+    position: relative;
+}
+
+.hero-home::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 56px;
+    background: var(--mint);
+
+    clip-path: polygon(
+        0 48%,
+        9% 72%,
+        23% 35%,
+        34% 66%,
+        47% 45%,
+        60% 75%,
+        73% 38%,
+        88% 65%,
+        100% 42%,
+        100% 100%,
+        0 100%
+    );
+}
+
+.min-vh-70 {
+    min-height: 540px;
+}
+
+.hero-copy {
+    position: relative;
+    z-index: 2;
+}
+
+.eyebrow {
+    display: inline-block;
+    margin-bottom: 0.6rem;
+    font-size: 0.78rem;
+    letter-spacing: 0.15em;
+    font-weight: 800;
+    color: var(--aqua);
+}
+
+.hero-copy h1,
+.page-hero h1 {
+    margin-bottom: 1rem;
+    font-size: 3.6rem;
+    font-weight: 900;
+    line-height: 1.05;
+    color: var(--navy);
+    text-transform: uppercase;
+}
+
+.hero-copy h1 span {
+    color: var(--aqua);
+}
+
+.hero-copy .lead {
+    max-width: 560px;
+}
+
+
+/* =========================
+   PAGE HERO
+   ========================= */
+
+.page-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 5rem 0 4.4rem;
+    text-align: center;
+
+    background: linear-gradient(
+        135deg,
+        var(--ice),
+        var(--mint)
+    );
+}
+
+.page-hero::after {
+    content: "";
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    right: -80px;
+    top: -100px;
+    border: 38px solid rgba(34, 184, 196, 0.08);
+    border-radius: 50%;
+}
+
+.page-hero h1 {
+    font-size: 3rem;
+}
+
+.page-hero p {
+    margin-bottom: 0;
+    font-size: 1.15rem;
+}
+
+
+/* =========================
+   FEATURE STRIP
+   ========================= */
+
+.feature-strip {
+    background: var(--mint);
+    padding: 2.1rem 0 1.5rem;
+}
+
+.feature-icon {
+    font-size: 2rem;
+    color: var(--aqua);
+    font-weight: 900;
+}
+
+.feature-strip h6 {
+    margin: 0.4rem 0 0.15rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.feature-strip p {
+    font-size: 0.85rem;
+}
+
+
+/* =========================
+   SECTION HEADINGS
+   ========================= */
+
+.section-heading {
+    max-width: 760px;
+    margin: 0 auto 2.5rem;
+}
+
+.section-heading h2 {
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: var(--navy);
+}
+
+
+/* =========================
+   CARDS
+   ========================= */
+
+.image-card,
+.program-card,
+.event-card,
+.activity-card,
+.post-card {
+    display: block;
+    height: 100%;
+    overflow: hidden;
+    background: var(--white);
+    border-radius: 14px;
+    text-decoration: none !important;
+    box-shadow: 0 7px 25px rgba(0, 37, 66, 0.1);
+    transition: 0.25s;
+}
+
+.image-card:hover,
+.program-card:hover,
+.event-card:hover,
+.activity-card:hover,
+.post-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(0, 37, 66, 0.16);
+}
+
+.image-card img,
+.program-card img,
+.event-card img,
+.activity-card img,
+.post-card img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.image-card > div {
+    padding: 1.15rem;
+}
+
+.image-card h4 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--navy);
+}
+
+.image-card p {
+    margin: 0;
+    color: #52697b;
+}
+
+
+/* =========================
+   COUPON BANNER
+   ========================= */
+
+.coupon-banner {
+    padding: 2.2rem 0;
+    color: var(--white);
+
+    background: linear-gradient(
+        135deg,
+        #49c9cd,
+        #1da7b5
+    );
+}
+
+.coupon-badge {
+    display: inline-block;
+    margin-bottom: 0.6rem;
+    padding: 0.5rem 1rem;
+    background: var(--white);
+    color: var(--aqua);
+    border-radius: 10px;
+    font-size: 1.7rem;
+    font-weight: 900;
+}
+
+.coupon-banner h3 {
+    font-weight: 900;
+}
+
+
+/* =========================
+   IMAGES AND PROGRESS
+   ========================= */
+
+.rounded-xl {
+    border-radius: 20px;
+}
+
+.progress {
+    height: 25px;
+    background: #dff3f4;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    background: linear-gradient(
+        90deg,
+        var(--aqua),
+        var(--navy)
+    );
+    font-weight: 700;
+}
+
+
+/* =========================
+   PROGRAMS
+   ========================= */
+
+.pill {
+    display: inline-block;
+    padding: 0.3rem 0.65rem;
+    background: var(--mint);
+    color: var(--navy);
+    border-radius: 30px;
+    font-size: 0.75rem;
+    font-weight: 800;
+}
+
+.program-card h3,
+.event-card h3 {
+    margin-top: 0.65rem;
+    color: var(--navy);
+    font-weight: 800;
+}
+
+.program-card ul {
+    padding-left: 1.1rem;
+}
+
+.navy-band {
+    background: linear-gradient(
+        135deg,
+        var(--deep),
+        var(--navy)
+    );
+}
+
+.big-icon {
+    font-size: 2.4rem;
+    color: var(--aqua);
+}
+
+
+/* =========================
+   FORM AND SCHEDULE CARDS
+   ========================= */
+
+.schedule-box,
+.form-card,
+.contact-panel {
+    padding: 2rem;
+    background: var(--white);
+    border: 1px solid #d8eff0;
+    border-radius: 18px;
+    box-shadow: 0 8px 28px rgba(0, 37, 66, 0.08);
+}
+
+
+/* =========================
+   TABLES
+   ========================= */
+
+.table-responsive {
+    width: 100%;
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background: var(--navy);
+    color: var(--white);
+    border: 0;
+    white-space: nowrap;
+}
+
+
+/* =========================
+   GALLERY
+   ========================= */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.gallery-item {
+    min-width: 0;
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    background: transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.gallery-item:nth-child(1),
+.gallery-item:nth-child(7) {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+.gallery-item:nth-child(1) img,
+.gallery-item:nth-child(7) img {
+    height: 455px;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05);
+    filter: brightness(0.9);
+}
+
+
+/* =========================
+   SOCIAL MEDIA
+   ========================= */
+
+.social-card {
+    height: 100%;
+    padding: 2rem 1rem;
+    background: var(--ice);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+}
+
+.social-circle {
+    display: flex;
+    width: 74px;
+    height: 74px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+    background: var(--navy);
+    color: var(--white);
+    border-radius: 50%;
+    font-size: 2rem;
+    font-weight: 900;
+}
+
+
+/* =========================
+   COUPON CARDS
+   ========================= */
+
+.coupon-card {
+    display: flex;
+    height: 100%;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 2rem;
+    border: 2px dashed var(--aqua);
+    border-radius: 16px;
+
+    background: linear-gradient(
+        135deg,
+        #f9ffff,
+        #ddf8f6
+    );
+}
+
+.coupon-value {
+    font-size: 2rem;
+    color: var(--navy);
+    font-weight: 900;
+}
+
+.coupon-card code {
+    padding: 0.35rem 0.6rem;
+    background: var(--white);
+    color: var(--navy);
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+
+/* =========================
+   CONTACT
+   ========================= */
+
+.fake-map {
+    position: relative;
+    display: flex;
+    height: 170px;
+    margin-top: 1rem;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 14px;
+    color: #6b8c95;
+    font-weight: 900;
+
+    background: repeating-linear-gradient(
+        35deg,
+        #e7f5f5,
+        #e7f5f5 18px,
+        #d7eeee 18px,
+        #d7eeee 36px
+    );
+}
+
+.fake-map span {
+    margin-top: 0.5rem;
+    padding: 0.4rem 0.8rem;
+    background: var(--navy);
+    color: var(--white);
+    border-radius: 20px;
+}
+
+
+/* =========================
+   FORMS
+   ========================= */
+
+.form-control {
+    min-height: 46px;
+    border: 1px solid #b9dfe3;
+    border-radius: 9px;
+}
+
+.form-control:focus {
+    border-color: var(--aqua);
+    box-shadow: 0 0 0 0.2rem rgba(34, 184, 196, 0.15);
+}
+
+
+/* =========================
+   AJAX EVENT CARDS
+   ========================= */
+
+.ajax-event-card {
+    height: 100%;
+    padding: 1.25rem;
+    background: var(--white);
+    border: 1px solid #d8eff0;
+    border-radius: 14px;
+    box-shadow: 0 7px 25px rgba(0, 37, 66, 0.08);
+}
+
+.ajax-event-card h5 {
+    color: var(--navy);
+    font-weight: 800;
+}
+
+
+/* =========================
+   VUE COMPONENT
+   ========================= */
+
+.vue-tip-card {
+    padding: 2rem;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    box-shadow: 0 8px 28px rgba(0, 37, 66, 0.08);
+
+    background: linear-gradient(
+        135deg,
+        var(--ice),
+        var(--mint)
+    );
+}
+
+.vue-tip-card h3 {
+    margin-top: 0.5rem;
+    color: var(--navy);
+    font-weight: 800;
+}
+
+
+/* =========================
+   JQUERY UI ACCORDION
+   ========================= */
+
+.ui-accordion {
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.ui-accordion .ui-accordion-header {
+    margin-top: 0.35rem;
+    padding: 1rem;
+    background: var(--navy);
+    color: var(--white);
+    border: 0;
+    font-weight: 700;
+}
+
+.ui-accordion .ui-accordion-header:hover {
+    background: var(--deep);
+}
+
+.ui-accordion .ui-accordion-header.ui-state-active {
+    background: var(--aqua);
+    color: var(--white);
+}
+
+.ui-accordion .ui-accordion-content {
+    padding: 1.25rem;
+    border: 1px solid var(--line);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+
+/* =========================
+   JQUERY UI DATEPICKER
+   ========================= */
+
+.ui-datepicker {
+    z-index: 1050 !important;
+}
+
+.ui-datepicker-header {
+    background: var(--navy);
+    color: var(--white);
+    border: 0;
+}
+
+.ui-datepicker-calendar a {
+    text-align: center;
+}
+
+.ui-datepicker-calendar .ui-state-active {
+    background: var(--aqua);
+    border-color: var(--aqua);
+    color: var(--white);
+}
+
+
+/* =========================
+   FOOTER
+   ========================= */
+
+.site-footer {
+    position: relative;
+    background: var(--navy);
+    color: #cde7ec;
+}
+
+.wave-top {
+    height: 35px;
+    background: var(--white);
+
+    clip-path: polygon(
+        0 50%,
+        12% 20%,
+        24% 60%,
+        38% 30%,
+        53% 63%,
+        66% 25%,
+        81% 58%,
+        92% 28%,
+        100% 45%,
+        100% 0,
+        0 0
+    );
+}
+
+.footer-logo {
+    display: block;
+    width: 180px;
+    max-width: 100%;
+    padding: 5px;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 10px;
+}
+
+.site-footer h6 {
+    color: var(--white);
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+.site-footer a {
+    display: block;
+    margin: 0.25rem 0;
+    color: #cde7ec;
+}
+
+.site-footer a:hover {
+    color: var(--white);
+}
+
+.social-dots {
+    display: flex;
+    gap: 0.6rem;
+}
+
+.social-dots a {
+    display: flex;
+    width: 34px;
+    height: 34px;
+    align-items: center;
+    justify-content: center;
+    background: var(--aqua);
+    color: var(--white) !important;
+    border-radius: 50%;
+    font-weight: 900;
+}
+
+.site-footer hr {
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+
+/* ==================================================
+   TABLET AND SMALL LAPTOP
+   768px TO 991px
+   ================================================== */
+
+@media (max-width: 991.98px) {
+
+    .navbar {
+        min-height: 70px;
+    }
+
+    .navbar-brand img {
+        width: 145px !important;
+        height: 48px !important;
+        max-width: 145px !important;
+    }
+
+    .navbar .nav-link {
+        margin: 0.15rem 0;
+        padding: 0.6rem 0;
+    }
+
+    .navbar-collapse {
+        padding-bottom: 1rem;
+    }
+
+    .navbar-nav .btn {
+        margin-top: 0.5rem;
+        display: inline-block;
+    }
+
+    .hero-home {
+        min-height: 520px;
+
+        background:
+            linear-gradient(
+                rgba(244, 253, 255, 0.92),
+                rgba(244, 253, 255, 0.9)
+            ),
+            url("../images/hero-swimmers.jpg")
+            center / cover no-repeat;
+    }
+
+    .min-vh-70 {
+        min-height: 500px;
+    }
+
+    .hero-copy h1 {
+        font-size: 3rem;
+    }
+
+    .page-hero h1 {
+        font-size: 2.7rem;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-item:nth-child(1),
+    .gallery-item:nth-child(7) {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+
+    .gallery-item img,
+    .gallery-item:nth-child(1) img,
+    .gallery-item:nth-child(7) img {
+        height: 260px;
+    }
+
+}
+
+
+/* ==================================================
+   LARGE PHONE
+   576px TO 767px
+   ================================================== */
+
+@media (max-width: 767.98px) {
+
+    body {
+        font-size: 16px;
+    }
+
+    .container {
+        max-width: 100%;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .navbar-brand img {
+        width: 135px !important;
+        height: 46px !important;
+        max-width: 135px !important;
+    }
+
+    .hero-home {
+        min-height: 490px;
+    }
+
+    .min-vh-70 {
+        min-height: 470px;
+    }
+
+    .hero-copy h1 {
+        font-size: 2.55rem;
+    }
+
+    .page-hero {
+        padding: 3.8rem 0 3.4rem;
+    }
+
+    .page-hero h1 {
+        font-size: 2.4rem;
+    }
+
+    .section-heading h2 {
+        font-size: 1.9rem;
+    }
+
+    .coupon-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .coupon-card .btn {
+        width: 100%;
+    }
+
+    .schedule-box,
+    .form-card,
+    .contact-panel,
+    .vue-tip-card {
+        padding: 1.5rem;
+    }
+
+    .table {
+        min-width: 620px;
+    }
+
+}
+
+
+/* ==================================================
+   SMALL PHONE
+   575px AND BELOW
+   ================================================== */
+
+@media (max-width: 575.98px) {
+
+    body {
+        font-size: 16px;
+    }
+
+    p,
+    li,
+    label,
+    input,
+    select,
+    textarea,
+    button {
+        font-size: 16px;
+    }
+
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .navbar {
+        min-height: 66px;
+        padding-top: 6px;
+        padding-bottom: 6px;
+    }
+
+    .navbar-brand img {
+        width: 120px !important;
+        height: 42px !important;
+        max-width: 120px !important;
+    }
+
+    .navbar-toggler {
+        padding: 0.35rem 0.55rem;
+    }
+
+    .navbar .nav-link {
+        padding: 0.65rem 0;
+        font-size: 0.9rem;
+    }
+
+    .navbar-nav .btn {
+        display: block;
+        width: 100%;
+        min-height: 44px;
+        margin-top: 0.5rem;
+    }
+
+    .hero-home {
+        min-height: 470px;
+        text-align: center;
+    }
+
+    .min-vh-70 {
+        min-height: 450px;
+    }
+
+    .hero-copy h1,
+    .page-hero h1 {
+        font-size: 2.15rem;
+    }
+
+    .hero-copy .lead {
+        font-size: 1rem;
+    }
+
+    .hero-copy .btn {
+        display: block;
+        width: 100%;
+        min-height: 46px;
+        margin: 0.6rem 0;
+    }
+
+    .page-hero {
+        padding: 3rem 0;
+    }
+
+    .page-hero p {
+        font-size: 1rem;
+    }
+
+    .section-heading {
+        margin-bottom: 1.75rem;
+    }
+
+    .section-heading h2 {
+        font-size: 1.7rem;
+    }
+
+    .feature-strip {
+        padding: 1.6rem 0 1rem;
+    }
+
+    .feature-strip .col-6,
+    .feature-strip .col-12 {
+        margin-bottom: 1rem;
+    }
+
+    .image-card img,
+    .program-card img,
+    .event-card img,
+    .activity-card img,
+    .post-card img {
+        height: 210px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .gallery-item,
+    .gallery-item:nth-child(1),
+    .gallery-item:nth-child(7) {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .gallery-item img,
+    .gallery-item:nth-child(1) img,
+    .gallery-item:nth-child(7) img {
+        height: 240px;
+    }
+
+    .coupon-banner {
+        text-align: center;
+    }
+
+    .coupon-banner .btn {
+        width: 100%;
+        min-height: 46px;
+    }
+
+    .coupon-card {
+        padding: 1.25rem;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .coupon-value {
+        font-size: 1.6rem;
+    }
+
+    .coupon-card .btn {
+        width: 100%;
+    }
+
+    .social-card {
+        padding: 1.4rem 0.75rem;
+    }
+
+    .social-card .btn {
+        width: 100%;
+    }
+
+    .social-circle {
+        width: 62px;
+        height: 62px;
+        font-size: 1.6rem;
+    }
+
+    .schedule-box,
+    .form-card,
+    .contact-panel,
+    .vue-tip-card {
+        padding: 1.15rem;
+        border-radius: 14px;
+    }
+
+    .table {
+        min-width: 620px;
+    }
+
+    .ajax-event-card {
+        padding: 1rem;
+    }
+
+    .progress {
+        height: 30px;
+    }
+
+    .progress-bar {
+        font-size: 0.75rem;
+    }
+
+    .ui-accordion .ui-accordion-header {
+        padding: 0.9rem;
+        font-size: 1rem;
+    }
+
+    .footer-logo {
+        width: 150px;
+    }
+
+}
+
+/* 2026 editorial refresh: restrained color, real photography, clear hierarchy. */
+:root {
+    --navy: #18353d;
+    --deep: #112a31;
+    --aqua: #1d747a;
+    --teal: #1d747a;
+    --mint: #edf4f2;
+    --ice: #f6f8f6;
+    --line: #dce5e2;
+    --text: #273c42;
+}
+
+body { font-family: "Avenir Next", "Segoe UI", Arial, sans-serif; line-height: 1.65; }
+body p { color: #52646a; }
+a { transition: color .2s ease, background-color .2s ease; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--aqua); outline-offset: 3px; }
+
+.navbar { min-height: 72px; border-bottom: 1px solid var(--line); box-shadow: none !important; }
+.navbar .container { max-width: 1240px; }
+.navbar .brand-logo {
+    display: block; width: 104px !important; max-width: 104px !important;
+    height: 70px !important; object-fit: contain;
+}
+.navbar .nav-link { margin: 0 .15rem; font-size: .83rem; font-weight: 600; text-transform: none; }
+.navbar .nav-link:hover, .navbar .nav-link.active { color: var(--aqua) !important; }
+.dropdown-menu { border: 1px solid var(--line); border-radius: 4px; box-shadow: 0 12px 28px rgba(17,42,49,.08); }
+.dropdown-item { padding: .55rem 1.1rem; color: var(--navy); }
+.dropdown-item:hover { background: var(--ice); color: var(--aqua); }
+
+.btn { border-radius: 4px; font-weight: 650; box-shadow: none !important; }
+.btn-aqua { background: var(--aqua); border: 1px solid var(--aqua); }
+.btn-aqua:hover { background: var(--deep); border-color: var(--deep); transform: none; }
+.btn-outline-navy { border: 1px solid var(--navy); }
+.btn-outline-navy:hover { background: var(--navy); }
+
+.hero-home {
+    min-height: 540px;
+    background: linear-gradient(90deg, #f6f8f6 0%, #f6f8f6 32%, rgba(246,248,246,.94) 44%, rgba(246,248,246,.08) 68%),
+      url("../images/photography/32928609.jpg") center 47% / cover no-repeat;
+}
+.hero-home::after, .page-hero::after, .wave-top { display: none; }
+.hero-home .min-vh-70 { min-height: 540px; }
+.hero-copy { padding-top: 3rem; padding-bottom: 3rem; }
+.eyebrow { color: var(--aqua); font-size: .72rem; letter-spacing: .16em; font-weight: 700; }
+.hero-copy h1, .page-hero h1 {
+    color: var(--navy); font-size: clamp(2.6rem, 4.3vw, 4.35rem);
+    line-height: 1.08; letter-spacing: -.045em; font-weight: 700; text-transform: none;
+}
+.hero-copy h1 span { color: var(--navy); }
+.hero-copy .lead { max-width: 490px; color: #455a60; font-size: 1.08rem; }
+.page-hero { padding: 4rem 0 3.6rem; background: var(--ice); border-bottom: 1px solid var(--line); }
+.page-hero h1 { font-size: clamp(2.3rem, 3.5vw, 3.5rem); }
+.page-hero p { color: #607178; font-size: 1.02rem; }
+
+.feature-strip { padding: 2.1rem 0 1.5rem; background: #fff; border-bottom: 1px solid var(--line); }
+.feature-icon, .big-icon { color: var(--aqua); }
+.feature-strip h6 { color: var(--navy); font-weight: 700; text-transform: none; }
+.section-heading { max-width: 670px; margin-bottom: 2.3rem; }
+.section-heading h2 { color: var(--navy); font-size: clamp(1.8rem, 2.5vw, 2.5rem); font-weight: 700; letter-spacing: -.035em; }
+
+.image-card, .program-card, .event-card, .activity-card, .post-card,
+.schedule-box, .form-card, .contact-panel, .social-card, .ajax-event-card, .vue-tip-card {
+    border: 1px solid var(--line); border-radius: 5px; box-shadow: none; background: #fff;
+}
+.image-card:hover, .program-card:hover, .event-card:hover, .activity-card:hover, .post-card:hover {
+    transform: none; box-shadow: 0 10px 26px rgba(17,42,49,.07);
+}
+.image-card img, .program-card img, .event-card img, .activity-card img, .post-card img {
+    height: 235px; object-fit: cover;
+}
+.image-card > div { padding: 1.3rem 1.4rem 1.45rem; }
+.image-card h4 { font-size: 1.08rem; font-weight: 700; text-transform: none; }
+.image-card p { margin-top: .28rem; font-size: .93rem; }
+.rounded-xl { border-radius: 5px; }
+.shadow { box-shadow: none !important; }
+.pill { background: var(--mint); border-radius: 3px; font-weight: 650; }
+.program-card h3, .event-card h3 { font-weight: 700; }
+
+.coupon-banner { padding: 2.4rem 0; background: var(--navy); }
+.coupon-banner h3 { font-weight: 700; }
+.coupon-banner p, .navy-band p { color: #e1eeec; }
+.coupon-badge { border-radius: 3px; color: var(--navy); font-weight: 700; }
+.coupon-card { border: 1px solid var(--line); border-radius: 5px; background: var(--ice); }
+.coupon-value { font-weight: 700; }
+.navy-band { background: var(--navy); }
+.progress { height: 20px; border-radius: 3px; background: var(--mint); }
+.progress-bar { background: var(--aqua); }
+
+.gallery-grid { gap: 12px; }
+.gallery-item { border-radius: 4px; }
+.gallery-item img { height: 230px; }
+.gallery-item:nth-child(1) img, .gallery-item:nth-child(7) img { height: 472px; }
+.gallery-item:hover img { transform: scale(1.025); filter: none; }
+.social-circle { background: var(--mint); color: var(--navy); }
+.fake-map { border: 1px solid var(--line); border-radius: 4px; background: var(--ice); }
+.form-control { border-color: var(--line); border-radius: 4px; }
+.vue-tip-card { background: var(--ice); }
+.ui-accordion { border-radius: 4px; }
+.ui-accordion .ui-accordion-header { background: var(--navy); }
+.ui-accordion .ui-accordion-header.ui-state-active { background: var(--aqua); }
+
+.site-footer { background: var(--deep); }
+.site-footer p { color: #c9d9d8; }
+.site-footer .footer-brand { display: inline-block; width: 122px; padding: 8px; background: #fff; border-radius: 4px; }
+.site-footer .footer-logo { display: block; width: 100%; max-width: 100%; padding: 0; background: none; border-radius: 0; }
+.site-footer h6 { font-weight: 700; text-transform: none; }
+.site-footer a { color: #d7e5e4; }
+.site-footer .photo-credit { display: inline; text-decoration: underline; }
+.social-dots a { background: #32545b; }
+
+@media (max-width: 991.98px) {
+    .hero-home { background: linear-gradient(90deg, rgba(246,248,246,.96), rgba(246,248,246,.80)), url("../images/photography/32928609.jpg") center / cover no-repeat; }
+    .navbar-collapse { padding: .8rem 0 1rem; }
+}
+@media (max-width: 575.98px) {
+    .hero-home, .hero-home .min-vh-70 { min-height: 500px; }
+    .hero-copy { text-align: left; }
+    .hero-copy h1, .page-hero h1 { font-size: 2.5rem; }
+    .page-hero { padding: 3rem 0; }
+    .gallery-item img, .gallery-item:nth-child(1) img, .gallery-item:nth-child(7) img { height: 240px; }
+}
+
+// WEB802 Sass additions. The original site styles above remain editable in Sass.
+[hidden] { display: none !important; }
+$accent-color: #1d747a;
+$panel-border: #dce5e2;
+%focus-ring {
+    outline: 2px solid $accent-color;
+    outline-offset: 3px;
+}
+@mixin clean-panel($padding: 2rem) {
+    padding: $padding;
+    border: 1px solid $panel-border;
+    border-radius: 5px;
+    background: #fff;
+}
+.member-panel {
+    @include clean-panel;
+    max-width: 540px;
+    margin: 0 auto;
+    h1 { color: var(--navy); font-size: 2.3rem; }
+}
+.content-panel { @include clean-panel; }
+.post-body { white-space: pre-line; }
+.form-message:empty { display: none; }
+.admin-row {
+    display: flex;
+    align-items: center;
+    gap: .25rem;
+    padding: .55rem 0;
+    border-bottom: 1px solid $panel-border;
+    span { flex: 1; }
+}
+.member-panel a:focus-visible, .admin-row button:focus-visible { @extend %focus-ring; }
+@media (max-width: 575.98px) {
+    .member-panel, .content-panel { padding: 1.25rem; }
+    .admin-row { flex-wrap: wrap; }
+}

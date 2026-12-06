@@ -12,6 +12,8 @@
     <meta name="description"
           content="Splashes swimming coaching and tournament website">
 
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#18353d">
     <link rel="icon"
           href="images/favicon.png">
 
@@ -66,16 +68,19 @@
                     <li class="nav-item"><a class="nav-link" href="coaching.html">Coaching</a></li>
                     <li class="nav-item"><a class="nav-link" href="tournaments.html">Events</a></li>
                     <li class="nav-item"><a class="nav-link" href="activities.html">Activities</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Swim Tips</a></li>
                     <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" id="exploreMenu" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">More</a>
                         <div class="dropdown-menu dropdown-menu-right" aria-labelledby="exploreMenu">
+                            <a class="dropdown-item" href="gallery.html">Gallery</a>
                             <a class="dropdown-item" href="coupons.html">Coupons</a>
                             <a class="dropdown-item" href="social.html">Social</a>
                             <a class="dropdown-item" href="contact.html">Contact</a>
                         </div>
                     </li>
+                    <li class="nav-item" id="loginNav"><a class="nav-link" href="login.html">Log in</a></li>
+                    <li class="nav-item" id="accountNav" hidden><a class="nav-link" href="dashboard.html">My account</a></li>
                     <li class="nav-item ml-lg-3"><a class="btn btn-aqua btn-sm px-3" href="register.html">Join a Class</a></li>
                 </ul>
 
@@ -112,296 +117,18 @@
 
 
 
-    <!-- Tournament Search and Filter -->
-
     <section class="container py-5">
-
-
         <div class="section-heading text-center">
-
-            <span class="eyebrow">
-                FIND YOUR NEXT RACE
-            </span>
-
-            <h2>
-                2026 Tournament Schedule
-            </h2>
-
-            <p>
-                Search by tournament name or filter
-                events by swimmer level.
-            </p>
-
+            <span class="eyebrow">ACADEMY EVENTS</span>
+            <h2>Find your next swim event</h2>
+            <p>Browse the class-project event schedule and choose a place to register.</p>
         </div>
-
-
         <div class="form-row mb-4">
-
-
-            <!-- Tournament Search -->
-
-            <div class="col-md-5 mb-3 mb-md-0">
-
-                <label class="sr-only"
-                       for="eventSearch">
-
-                    Search tournaments
-
-                </label>
-
-                <input id="eventSearch"
-                       type="text"
-                       class="form-control"
-                       placeholder="Search tournaments">
-
-            </div>
-
-
-
-            <!-- Tournament Level Filter -->
-
-            <div class="col-md-4">
-
-                <label class="sr-only"
-                       for="eventLevel">
-
-                    Filter tournament level
-
-                </label>
-
-                <select id="eventLevel"
-                        class="form-control">
-
-                    <option value="all">
-                        All levels
-                    </option>
-
-                    <option value="beginner">
-                        Beginner
-                    </option>
-
-                    <option value="competitive">
-                        Competitive
-                    </option>
-
-                    <option value="elite">
-                        Elite
-                    </option>
-
-                </select>
-
-            </div>
-
-
+            <div class="col-md-6 mb-3 mb-md-0"><label for="eventSearch">Search events</label><input id="eventSearch" type="search" class="form-control" placeholder="Event name or location"></div>
+            <div class="col-md-4"><label for="eventLevel">Swim level</label><select id="eventLevel" class="form-control"><option value="all">All levels</option><option value="Beginner">Beginner</option><option value="Intermediate">Intermediate</option><option value="Competitive">Competitive</option><option value="Elite">Elite</option></select></div>
         </div>
-
-
-
-        <!-- Tournament Cards -->
-
-        <div class="row"
-             id="eventGrid">
-
-
-            <!-- Summer Splash Meet -->
-
-            <div class="col-md-4 mb-4 event-card-wrap"
-                 data-level="beginner">
-
-                <div class="event-card">
-
-                    <img src="images/photography/16769521.jpg"
-                         alt="Swimmers race freestyle in outdoor lanes">
-
-                    <div class="p-4">
-
-                        <span class="pill">
-                            Beginner
-                        </span>
-
-                        <h3>
-                            Summer Splash Meet
-                        </h3>
-
-                        <p>
-
-                            <strong>
-                                June 13, 2026
-                            </strong>
-
-                            <br>
-
-                            Blue Wave Aquatic Center
-
-                        </p>
-
-                        <p>
-                            A friendly kickoff meet with medals,
-                            relays and family activities.
-                        </p>
-
-                        <a href="register.html"
-                           class="btn btn-aqua btn-block">
-
-                            Register
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <!-- City Championship -->
-
-            <div class="col-md-4 mb-4 event-card-wrap"
-                 data-level="competitive">
-
-                <div class="event-card">
-
-                    <img src="images/photography/30191400.jpg"
-                         alt="A competitive swimmer performs backstroke">
-
-                    <div class="p-4">
-
-                        <span class="pill">
-                            Competitive
-                        </span>
-
-                        <h3>
-                            City Championship
-                        </h3>
-
-                        <p>
-
-                            <strong>
-                                August 8, 2026
-                            </strong>
-
-                            <br>
-
-                            Riverside Pool
-
-                        </p>
-
-                        <p>
-                            Qualifying races across every stroke
-                            with team points and finals.
-                        </p>
-
-                        <a href="register.html"
-                           class="btn btn-aqua btn-block">
-
-                            Register
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-
-            <!-- Winter Invitational -->
-
-            <div class="col-md-4 mb-4 event-card-wrap"
-                 data-level="elite">
-
-                <div class="event-card">
-
-                    <img src="images/photography/33984219.jpg"
-                         alt="A swimmer trains in a competition lane">
-
-                    <div class="p-4">
-
-                        <span class="pill">
-                            Elite
-                        </span>
-
-                        <h3>
-                            Winter Invitational
-                        </h3>
-
-                        <p>
-
-                            <strong>
-                                December 5, 2026
-                            </strong>
-
-                            <br>
-
-                            Olympic Swim Complex
-
-                        </p>
-
-                        <p>
-                            Our premier end of year meet
-                            for advanced competitive swimmers.
-                        </p>
-
-                        <a href="register.html"
-                           class="btn btn-aqua btn-block">
-
-                            Register
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-        </div>
-
+        <div id="ajaxEvents" class="row" aria-live="polite"><p class="col-12">Loading events…</p></div>
     </section>
-
-
-
-    <!-- jQuery AJAX Tournament Component -->
-
-    <section class="container pb-5">
-
-        <div class="section-heading text-center">
-
-            <span class="eyebrow">
-                DYNAMIC EVENT FEED
-            </span>
-
-            <h2>
-                Upcoming Meets
-            </h2>
-
-            <p>
-                The tournament information below is loaded
-                dynamically from a local JSON file using jQuery AJAX.
-            </p>
-
-        </div>
-
-
-        <div class="row"
-             id="ajaxEvents">
-
-            <div class="col-12 text-center">
-
-                <p>
-                    Loading tournament information...
-                </p>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
 
     <!-- Site Footer -->
 
@@ -570,6 +297,8 @@
     </script>
 
 
+    <script src="js/site.js"></script>
+    <script src="js/events.js"></script>
 </body>
 
 </html>

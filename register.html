@@ -12,6 +12,8 @@
     <meta name="description"
           content="Splashes swimming coaching and tournament website">
 
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#18353d">
     <link rel="icon"
           href="images/favicon.png">
 
@@ -72,16 +74,19 @@
                     <li class="nav-item"><a class="nav-link" href="coaching.html">Coaching</a></li>
                     <li class="nav-item"><a class="nav-link" href="tournaments.html">Events</a></li>
                     <li class="nav-item"><a class="nav-link" href="activities.html">Activities</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Swim Tips</a></li>
                     <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
                     <li class="nav-item dropdown">
                         <a class="nav-link dropdown-toggle" href="#" id="exploreMenu" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">More</a>
                         <div class="dropdown-menu dropdown-menu-right" aria-labelledby="exploreMenu">
+                            <a class="dropdown-item" href="gallery.html">Gallery</a>
                             <a class="dropdown-item" href="coupons.html">Coupons</a>
                             <a class="dropdown-item" href="social.html">Social</a>
                             <a class="dropdown-item" href="contact.html">Contact</a>
                         </div>
                     </li>
+                    <li class="nav-item" id="loginNav"><a class="nav-link" href="login.html">Log in</a></li>
+                    <li class="nav-item" id="accountNav" hidden><a class="nav-link" href="dashboard.html">My account</a></li>
                     <li class="nav-item ml-lg-3"><a class="btn btn-aqua btn-sm px-3" href="register.html">Join a Class</a></li>
                 </ul>
 
@@ -274,6 +279,13 @@
 
 
 
+                    <div class="form-group">
+                        <label for="eventId">Event or activity</label>
+                        <select id="eventId" class="form-control" required><option value="">Choose an event</option></select>
+                        <div class="invalid-feedback">Please choose an event.</div>
+                    </div>
+                    <p class="small">A member account is required. <a href="login.html">Log in</a> or <a href="signup.html">create one</a> before submitting.</p>
+
                     <!-- Program Interest -->
 
                     <div class="form-group">
@@ -451,6 +463,8 @@
 
                     </button>
 
+                    <p id="registrationMessage" class="form-message mt-3" role="alert"></p>
+
 
 
                     <!-- JavaScript Success Message -->
@@ -459,8 +473,7 @@
                          class="alert alert-success mt-3 d-none"
                          role="status">
 
-                        Registration request saved locally
-                        for this demo.
+                        Your request was saved. View it in <a href="dashboard.html">My account</a>.
 
                     </div>
 
@@ -649,6 +662,8 @@
     </script>
 
 
+    <script src="js/site.js"></script>
+    <script src="js/member.js"></script>
 </body>
 
 </html>

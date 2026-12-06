@@ -1,0 +1,12 @@
+{
+  "name": "Splashes Academy",
+  "short_name": "Splashes",
+  "description": "Swim tips, events, and member registration for a WEB802 class project.",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#f6f8f6",
+  "theme_color": "#18353d",
+  "icons": [
+    { "src": "/images/favicon.png", "sizes": "192x155", "type": "image/png" }
+  ]
+}
