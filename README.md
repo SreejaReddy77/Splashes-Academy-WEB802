@@ -6,7 +6,8 @@ This is the **WEB802 copy** of our WEB801 Splashes Academy website. It adds a sm
 
 1. Install Node.js 20 or newer and start a local MongoDB server.
 2. Run `npm install`.
-3. Copy `.env.example` to `.env`. Set `MONGO_URI` and replace `SESSION_SECRET` with a private random string of at least 32 characters. Keep `.env` out of Git.
+3. Create `.env` file under project folder
+3. Copy `.env.example` to `.env`. Set `MONGO_URI` and replace `SESSION_SECRET` with a private random string of at least 32 characters. website to generate 32 char random string -> https://randomkeygen.com/random-string and Keep `.env` out of Git.
 4. Run `npm run build:css`, then `npm start`.
 5. Open `http://localhost:3000`.
 
